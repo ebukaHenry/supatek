@@ -1,0 +1,74 @@
+
+/* SUPATEK - Global Design System */
+
+:root {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  color: #f5f7f8;
+  background: #101d2c;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --primary: #101d2c;
+  --secondary: #172638;
+  --surface: #202f40;
+  --accent: #a6ce39;
+  --text-light: #f5f7f8;
+  --text-muted: #aab5c0;
+  --border: rgba(255, 255, 255, 0.12);
+
+  --page-width: 1240px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--primary);
+}
+
+body,
+button,
+a {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--primary);
+}
