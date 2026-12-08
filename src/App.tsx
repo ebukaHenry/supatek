@@ -86,10 +86,17 @@ function App() {
           </div>
 
           <div className="hero-visual">
-            <div className="visual-overlay">
+            {/* <div className="visual-overlay">
               <span>INDUSTRIAL MATERIALS</span>
               <strong>Built for Industry.</strong>
-            </div>
+            </div> */}
+
+            <video width="640" height="360" controls>
+              {/* For a file at public/videos/intro.mp4 */}
+              <source src="/supatek.mp4" type="video/mp4" />
+            </video>
+  
+
           </div>
         </section>
         <Products />
