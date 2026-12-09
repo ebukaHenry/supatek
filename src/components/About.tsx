@@ -6,10 +6,16 @@ function About() {
 
         <div className="about-visual">
           <div className="about-visual-content">
-            <span>SUPATEK</span>
+            {/* <span>SUPATEK</span>
             <h3>Materials That Move Industry.</h3>
-            <p>POLYMER & INDUSTRIAL MATERIALS SUPPLY</p>
+            <p>POLYMER & INDUSTRIAL MATERIALS SUPPLY</p> */}
           </div>
+
+            <video width="640" height="360" controls>
+              {/* For a file at public/videos/intro.mp4 */}
+              <source src="/supa-teck-vid.mp4" type="video/mp4" />
+            </video>
+          
 
           <div className="about-decoration"></div>
         </div>
