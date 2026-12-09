@@ -64,5 +64,26 @@ export const products: Product[] = [
     category: 'Nylon Materials',
     description: 'Black nylon materials supplied in rolls.',
     image: 'images/products/black-nylon.jpg'
+  },
+  {
+    id: 10,
+    name: 'Black Nylon Rolls',
+    category: 'Nylon Materials',
+    description: 'Black nylon materials supplied in rolls.',
+    image: 'images/products/supa-teck3.jpg'
+  },
+  {
+    id: 11,
+    name: 'Black Masterbatch',
+    category: 'Nylon Materials',
+    description: 'For plastic production.',
+    image: 'images/products/supa-teck2.jpeg'
+  },
+  {
+    id: 12,
+    name: 'Lldpe Industrial',
+    category: 'Nylon Materials',
+    description: 'Black nylon materials supplied in bags.',
+    image: 'images/products/supa-teck1.jpg'
   }
 ]
